@@ -39,7 +39,7 @@ struct AppConfigurationDebug: AppConfiguration {
 }
 
 struct AppConfigurationAppStore: AppConfiguration {
-    let apiBaseUrl = URL(string: "http://193.168.3.162:8081")!
+    let apiBaseUrl = URL(string: "https://mobile-back.essedon.ru")!
     let imageBaseUrl = URL(string: "https://www.jazzesse.ru/upload/")!
     let isRelease = true
     let flavor: Flavor = .prod
